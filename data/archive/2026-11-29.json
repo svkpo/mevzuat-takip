@@ -1,0 +1,28 @@
+{
+  "tarih": "2026-11-29",
+  "olusturulma": "2026-11-29T05:48:04+03:00",
+  "resmi_gazete": {
+    "kaynak": "Resmî Gazete",
+    "sayilar": [
+      {
+        "tarih": "2026-11-29",
+        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-11-29",
+        "status": "ok",
+        "tarih_metni": "29 Kasım 2026",
+        "sayi": "33445",
+        "items": [
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "YÖNETMELİK",
+            "baslik": "Mersin Büyükşehir Belediyesi İmar Yönetmeliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261129-1.htm",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          }
+        ],
+        "notes": []
+      }
+    ]
+  },
+  "kurumlar": []
+}
