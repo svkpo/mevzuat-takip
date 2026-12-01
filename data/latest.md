@@ -1,26 +1,25 @@
-# Mevzuat Takip – Ham Toplama (2026-11-30)
+# Mevzuat Takip – Ham Toplama (2026-12-01)
 
-Oluşturulma: 2026-11-30T05:54:12+03:00
+Oluşturulma: 2026-12-01T06:49:22+03:00
 
-## Resmî Gazete 2026-11-30 – sayı 33446 – durum: ok
+## Resmî Gazete 2026-12-01 – sayı 33447 – durum: ok
 
 **YÜRÜTME VE İDARE BÖLÜMÜ / YÖNETMELİK**
-- [Dokuz Eylül Üniversitesi Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-1.htm)
+- [Düzce Üniversitesi Süs ve Tıbbi Bitkiler Üretim Uygulama ve Araştırma Merkezi Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-1.htm)
 
-**YÜRÜTME VE İDARE BÖLÜMÜ / TEBLİĞLER**
-- [2026 Yılı Ekim Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-2.pdf)
-- [2026 Yılı Ekim Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-3.pdf)
-- [2026 Yılı Ekim Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-4.pdf)
-- [2026 Yılı Ekim Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-5.pdf)
+**YÜRÜTME VE İDARE BÖLÜMÜ / KURUL KARARI**
+- [Kamu Kurum ve Kuruluşları Tarafından Yapılan Genel Amaçlı Malî Raporlamanın Kavramsal Çerçevesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf)
 
 **YARGI BÖLÜMÜ / ANAYASA MAHKEMESİ KARARLARI**
-- [Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/151, K: 2026/137 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-6.pdf)
-- [Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2026/48, K: 2026/149 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-7.pdf)
-- [Anayasa Mahkemesinin 25/6/2026 Tarihli ve E: 2025/250, K: 2026/150 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-8.pdf)
-- [Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/149, K: 2026/159 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf)
-- [Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/153, K: 2026/160 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-10.pdf)
-- [Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2025/258, K: 2026/161 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-11.pdf)
-- [Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/52, K: 2026/163 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-12.pdf)
-- [Anayasa Mahkemesinin 16/7/2026 Tarihli ve E: 2026/28, K: 2026/165 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-13.pdf)
+- [Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2025/254, K: 2026/178 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-3.pdf)
+- [Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/29, K: 2026/194 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf)
+- [Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/47, K: 2026/195 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-5.pdf)
+- [Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/9, K: 2026/197 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-6.pdf)
+- [Anayasa Mahkemesinin 8/9/2026 Tarihli ve E: 2026/80, K: 2026/202 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-7.pdf)
+- [Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/62, K: 2026/211 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf)
+- [Anayasa Mahkemesinin 21/10/2026 Tarihli ve E: 2026/163, K: 2026/234 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-9.pdf)
+
+**YARGI BÖLÜMÜ / YARGITAY KARARLARI**
+- [Yargıtay 9. Hukuk Dairesine Ait Kararlar](https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-10.pdf)
 
 ## Kurum sayfaları
