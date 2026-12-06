@@ -1,0 +1,36 @@
+{
+  "tarih": "2026-12-06",
+  "olusturulma": "2026-12-06T12:55:09+03:00",
+  "resmi_gazete": {
+    "kaynak": "Resmî Gazete",
+    "sayilar": [
+      {
+        "tarih": "2026-12-06",
+        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-06",
+        "status": "ok",
+        "tarih_metni": "06 Aralık 2026",
+        "sayi": "33452",
+        "items": [
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "YÖNETMELİKLER",
+            "baslik": "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığı Çalışma Usul ve Esasları Hakkında Yönetmelik",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-1.htm",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "YÖNETMELİKLER",
+            "baslik": "Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-2.htm",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          }
+        ],
+        "notes": []
+      }
+    ]
+  },
+  "kurumlar": []
+}
