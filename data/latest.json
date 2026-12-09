@@ -1,29 +1,37 @@
 {
-  "tarih": "2026-12-08",
-  "olusturulma": "2026-12-08T15:50:16+03:00",
+  "tarih": "2026-12-09",
+  "olusturulma": "2026-12-09T17:18:03+03:00",
   "resmi_gazete": {
     "kaynak": "Resmî Gazete",
     "sayilar": [
       {
-        "tarih": "2026-12-08",
-        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-08",
+        "tarih": "2026-12-09",
+        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-09",
         "status": "ok",
-        "tarih_metni": "08 Aralık 2026",
-        "sayi": "33454",
+        "tarih_metni": "09 Aralık 2026",
+        "sayi": "33455",
         "items": [
           {
             "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
-            "tur": "YÖNETMELİKLER",
-            "baslik": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
+            "tur": "MİLLETLERARASI ANDLAŞMA",
+            "baslik": "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf",
             "mukerrer": false,
             "anahtar_kelime": []
           },
           {
             "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
-            "tur": "YÖNETMELİKLER",
-            "baslik": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm",
+            "tur": "YÖNETMELİK",
+            "baslik": "İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YARGI BÖLÜMÜ",
+            "tur": "DANIŞTAY KARARI",
+            "baslik": "Danıştay Dördüncü Dairesine Ait Karar",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-3.pdf",
             "mukerrer": false,
             "anahtar_kelime": []
           }

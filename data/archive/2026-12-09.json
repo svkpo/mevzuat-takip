@@ -1,0 +1,44 @@
+{
+  "tarih": "2026-12-09",
+  "olusturulma": "2026-12-09T17:18:03+03:00",
+  "resmi_gazete": {
+    "kaynak": "Resmî Gazete",
+    "sayilar": [
+      {
+        "tarih": "2026-12-09",
+        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-09",
+        "status": "ok",
+        "tarih_metni": "09 Aralık 2026",
+        "sayi": "33455",
+        "items": [
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "MİLLETLERARASI ANDLAŞMA",
+            "baslik": "Türkiye Üniversite Hastaneleri Dayanıklılık Projesine İlişkin Olarak Uluslararası İmar ve Kalkınma Bankası ile İmzalanan Hibe Anlaşması",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-1.pdf",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "YÖNETMELİK",
+            "baslik": "İstanbul Kültür Üniversitesi Sürdürülebilir Kalkınma Uygulama ve Araştırma Merkezi Yönetmeliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-2.htm",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YARGI BÖLÜMÜ",
+            "tur": "DANIŞTAY KARARI",
+            "baslik": "Danıştay Dördüncü Dairesine Ait Karar",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261209-3.pdf",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          }
+        ],
+        "notes": []
+      }
+    ]
+  },
+  "kurumlar": []
+}
