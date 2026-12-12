@@ -1,0 +1,68 @@
+{
+  "tarih": "2026-12-12",
+  "olusturulma": "2026-12-12T19:31:48+03:00",
+  "resmi_gazete": {
+    "kaynak": "Resmî Gazete",
+    "sayilar": [
+      {
+        "tarih": "2026-12-12",
+        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-12",
+        "status": "ok",
+        "tarih_metni": "12 Aralık 2026",
+        "sayi": "33458",
+        "items": [
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "CUMHURBAŞKANI KARARI",
+            "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "GENELGE",
+            "baslik": "Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "TEBLİĞLER",
+            "baslik": "Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "TEBLİĞLER",
+            "baslik": "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "KURUL KARARLARI",
+            "baslik": "Enerji Piyasası Düzenleme Kurulunun 10/12/2026 Tarihli ve 15111, 15114 ve 15115 Sayılı Kararları",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-5.pdf",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YARGI BÖLÜMÜ",
+            "tur": "DANIŞTAY KARARI",
+            "baslik": "Danıştay Yedinci Dairesine Ait Karar",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-6.pdf",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          }
+        ],
+        "notes": []
+      }
+    ]
+  },
+  "kurumlar": []
+}
