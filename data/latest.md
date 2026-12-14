@@ -1,20 +1,19 @@
-# Mevzuat Takip – Ham Toplama (2026-12-13)
+# Mevzuat Takip – Ham Toplama (2026-12-14)
 
-Oluşturulma: 2026-12-13T18:34:16+03:00
+Oluşturulma: 2026-12-14T19:53:40+03:00
 
-## Resmî Gazete 2026-12-13 – sayı 33459 – durum: ok
+## Resmî Gazete 2026-12-14 – sayı 33460 – durum: ok
 
-**YÜRÜTME VE İDARE BÖLÜMÜ / CUMHURBAŞKANI KARARLARI**
-- [Birleşmiş Milletler Güvenlik Konseyinin 1267 (1999), 1988 (2011), 1989 (2011) ve 2253 (2015) Sayılı Kararlarıyla Listelenen Kişi, Kuruluş veya Organizasyonların Tasarrufunda Bulunan Malvarlığının Dondurulması Hakkındaki 30/9/2013 Tarihli ve 2013/5428 Sayılı Bakanlar Kurulu Kararının Eki (1) Sayılı Listede Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12128)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-1.pdf)
-- [4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12129)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf)
+**YÜRÜTME VE İDARE BÖLÜMÜ / YÖNETMELİKLER**
+- [Abdullah Gül Üniversitesi Lisans Eğitim Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-1.htm)
+- [İstanbul Sabahattin Zaim Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-2.htm)
+- [Nuh Naci Yazgan Üniversitesi Diş Hekimliği Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-3.htm)
 
-**YÜRÜTME VE İDARE BÖLÜMÜ / CUMHURBAŞKANLIĞINA VEKÂLET ETME İŞLEMİ**
-- [Cumhurbaşkanlığına, Cumhurbaşkanı Yardımcısı Cevdet YILMAZ’ın Vekâlet Etmesine Dair Tezkere](https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-3.pdf)
-
-**YÜRÜTME VE İDARE BÖLÜMÜ / YÖNETMELİK**
-- [İstanbul Medeniyet Üniversitesi Lisansüstü Eğitim Enstitüsü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-4.htm)
-
-**YÜRÜTME VE İDARE BÖLÜMÜ / TEBLİĞ**
-- [Ulusal Meslek Standartlarına Dair Tebliğde Değişiklik Yapılmasına İlişkin Tebliğ (No: 2026/14)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-5.htm)
+**YÜRÜTME VE İDARE BÖLÜMÜ / TEBLİĞLER**
+- [2026 Yılı Kasım Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-4.pdf)
+- [2026 Yılı Kasım Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-5.pdf)
+- [2026 Yılı Kasım Ayına Ait Hariçte İşleme İzin Belgelerinin (H1) Listesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-6.pdf)
+- [2026 Yılı Kasım Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-7.pdf)
+- [2026 Yılı Kasım Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-8.pdf)
 
 ## Kurum sayfaları
