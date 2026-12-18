@@ -1,29 +1,28 @@
-# Mevzuat Takip – Ham Toplama (2026-12-17)
+# Mevzuat Takip – Ham Toplama (2026-12-18)
 
-Oluşturulma: 2026-12-17T11:04:18+03:00
+Oluşturulma: 2026-12-18T10:45:59+03:00
 
-## Resmî Gazete 2026-12-17 – sayı 33463 – durum: ok
+## Resmî Gazete 2026-12-18 – sayı 33464 – durum: ok
 
-**YÜRÜTME VE İDARE BÖLÜMÜ / HÂKİMLER VE SAVCILAR KURULU KARARI**
-- [Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-1.pdf)
-
-**YÜRÜTME VE İDARE BÖLÜMÜ / YÖNETMELİK**
-- [Türk Silahlı Kuvvetlerinde, Jandarma Genel Komutanlığında ve Sahil Güvenlik Komutanlığında İlk Nasıp İstihkakına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-2.htm)
+**YÜRÜTME VE İDARE BÖLÜMÜ / YÖNETMELİKLER**
+- [Defterdarlıkların Kuruluş ve Görev Yönetmeliği](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-1.htm)
+- [Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-2.htm)
+- [Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-3.htm)
+- [Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-4.htm)
+- [Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-5.htm)
 
 **YÜRÜTME VE İDARE BÖLÜMÜ / TEBLİĞLER**
-- [Doğal Çiçek Soğanlarının 2027 Yılı İhracat Listesi Hakkında Tebliğ (No: 2026/32)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-3.htm)
-- [Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf)
+- [2872 Sayılı Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin Tebliğ (2027/1)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-6.htm)
+- [Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm)
+- [Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm)
+- [Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm)
+- [Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm)
+- [7381 Sayılı Nükleer Düzenleme Kanununun 25 inci Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezalarına İlişkin Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-11.htm)
 
-**YARGI BÖLÜMÜ / ANAYASA MAHKEMESİ KARARLARI**
-- [Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2024/150, K: 2026/65 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf)
-- [Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/22, K: 2026/179 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf)
-- [Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/115, K: 2026/215 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-7.pdf)
-- [Anayasa Mahkemesinin 2/7/2026 Tarihli ve 2024/22450 Başvuru Numaralı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-8.pdf)
-- [Anayasa Mahkemesinin 17/9/2026 Tarihli ve 2024/43621 Başvuru Numaralı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-9.pdf)
-- [Anayasa Mahkemesinin 17/6/2026 Tarihli ve 2024/59944 Başvuru Numaralı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf)
-- [Anayasa Mahkemesinin 30/6/2026 Tarihli ve 2021/65313 Başvuru Numaralı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-11.pdf)
-- [Anayasa Mahkemesinin 1/7/2026 Tarihli ve 2020/23815 Başvuru Numaralı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-12.pdf)
-- [Anayasa Mahkemesinin 21/7/2026 Tarihli ve 2023/7204 Başvuru Numaralı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-13.pdf)
-- [Anayasa Mahkemesinin 22/7/2026 Tarihli ve 2022/94960 Başvuru Numaralı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-14.pdf)
+**YÜRÜTME VE İDARE BÖLÜMÜ / KURUL KARARI**
+- [Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf)
+
+**YARGI BÖLÜMÜ / YARGITAY KARARLARI**
+- [Yargıtay 9. Hukuk Dairesine Ait Kararlar](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-13.pdf)
 
 ## Kurum sayfaları
