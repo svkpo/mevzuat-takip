@@ -1,28 +1,20 @@
-# Mevzuat Takip – Ham Toplama (2026-12-18)
+# Mevzuat Takip – Ham Toplama (2026-12-19)
 
-Oluşturulma: 2026-12-18T10:45:59+03:00
+Oluşturulma: 2026-12-19T10:29:13+03:00
 
-## Resmî Gazete 2026-12-18 – sayı 33464 – durum: ok
+## Resmî Gazete 2026-12-19 – sayı 33465 – durum: ok
 
 **YÜRÜTME VE İDARE BÖLÜMÜ / YÖNETMELİKLER**
-- [Defterdarlıkların Kuruluş ve Görev Yönetmeliği](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-1.htm)
-- [Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-2.htm)
-- [Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-3.htm)
-- [Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-4.htm)
-- [Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-5.htm)
+- [Aile ve Sosyal Hizmetler Bakanlığı Disiplin Amirleri Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-1.htm)
+- [Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-2.htm)
+- [Karayolları Trafik Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-3.htm)
+- [Elektrik Piyasası Yan Hizmetler Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm)
+- [Resmî İlan ve Reklam Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-5.htm)
 
-**YÜRÜTME VE İDARE BÖLÜMÜ / TEBLİĞLER**
-- [2872 Sayılı Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin Tebliğ (2027/1)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-6.htm)
-- [Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm)
-- [Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/14)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm)
-- [Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/15)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm)
-- [Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2026/16)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm)
-- [7381 Sayılı Nükleer Düzenleme Kanununun 25 inci Maddesi Uyarınca 2027 Yılında Uygulanacak İdari Para Cezalarına İlişkin Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-11.htm)
+**YÜRÜTME VE İDARE BÖLÜMÜ / TEBLİĞ**
+- [Sperma Üretimine Dair Tebliğ (No: 2026/4)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-6.htm)
 
-**YÜRÜTME VE İDARE BÖLÜMÜ / KURUL KARARI**
-- [Tasarruf Mevduatı Sigorta Fonu Fon Kurulunun 03/12/2026 Tarihli ve 2026/880 Sayılı Kararı](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-12.pdf)
-
-**YARGI BÖLÜMÜ / YARGITAY KARARLARI**
-- [Yargıtay 9. Hukuk Dairesine Ait Kararlar](https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-13.pdf)
+**YÜRÜTME VE İDARE BÖLÜMÜ / KURUL KARARLARI**
+- [Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15132, 15135, 15136, 15137, 15138, 15139, 15140, 15141 ve 15142 Sayılı Kararları](https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-7.pdf)
 
 ## Kurum sayfaları
