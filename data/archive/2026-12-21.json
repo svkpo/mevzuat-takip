@@ -1,0 +1,36 @@
+{
+  "tarih": "2026-12-21",
+  "olusturulma": "2026-12-21T11:25:45+03:00",
+  "resmi_gazete": {
+    "kaynak": "Resmî Gazete",
+    "sayilar": [
+      {
+        "tarih": "2026-12-21",
+        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-21",
+        "status": "ok",
+        "tarih_metni": "21 Aralık 2026",
+        "sayi": "33467",
+        "items": [
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "YÖNETMELİKLER",
+            "baslik": "Ağrı İbrahim Çeçen Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221-1.htm",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+            "tur": "YÖNETMELİKLER",
+            "baslik": "Karadeniz Teknik Üniversitesi Medikal Cihaz Tasarım ve Üretim Uygulama ve Araştırma Merkezi Yönetmeliği",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261221-2.htm",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          }
+        ],
+        "notes": []
+      }
+    ]
+  },
+  "kurumlar": []
+}
