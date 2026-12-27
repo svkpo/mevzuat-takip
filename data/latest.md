@@ -1,28 +1,15 @@
-# Mevzuat Takip – Ham Toplama (2026-12-26)
+# Mevzuat Takip – Ham Toplama (2026-12-27)
 
-Oluşturulma: 2026-12-26T11:11:37+03:00
+Oluşturulma: 2026-12-27T11:14:10+03:00
 
-## Resmî Gazete 2026-12-26 – sayı 33472 – durum: ok
-
-**YÜRÜTME VE İDARE BÖLÜMÜ / CUMHURBAŞKANI KARARI**
-- [İzmir İlinde Yürütülecek Kentsel Dönüşüm Uygulamaları Kapsamında Yapım İçin Yardım Verilmesine İlişkin Karar (Karar Sayısı: 12170)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-1.pdf)
-
-**YÜRÜTME VE İDARE BÖLÜMÜ / ATAMA KARARI**
-- [Cumhurbaşkanlığı Tarafından Yapılan Atama Hakkında Karar (Karar: 2026/442)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-2.pdf)
+## Resmî Gazete 2026-12-27 – sayı 33473 – durum: ok
 
 **YÜRÜTME VE İDARE BÖLÜMÜ / YÖNETMELİKLER**
-- [6831 Sayılı Orman Kanununun Ek 15 inci Maddesinin Uygulanmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-3.htm)
-- [Sayıştay Denetçi Yardımcılığı Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-4.htm)
-- [Sayıştay Meslek Mensuplarının Yabancı Ülkelere Gönderilmesi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-5.htm)
+- [Özyeğin Üniversitesi Yabancı Diller Yüksekokulu İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği](https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-1.htm)
+- [Sivas Bilim ve Teknoloji Üniversitesi Alaşım Geliştirme ve Eklemeli İmalat Uygulama ve Araştırma Merkezi Yönetmeliği](https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-2.htm)
 
-**YÜRÜTME VE İDARE BÖLÜMÜ / TEBLİĞLER**
-- [2027 Yılı Bilirkişilik Asgari Ücret Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm)
-- [Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-7.htm) `[Hukuk Muhakemeleri]`
-- [Hukuk Muhakemeleri Kanunu Tanık Ücret Tarifesi](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-8.htm) `[Hukuk Muhakemeleri]`
-- [İçme Suyu Arıtma Tesislerini İşletecek Personelin Eğitimi ve Sertifikalandırılmasına İlişkin Tebliğ](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-9.htm)
-
-**YÜRÜTME VE İDARE BÖLÜMÜ / KARARLAR**
-- [Malvarlığının Dondurulması Kararı (Karar Sayısı: 2026/5)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-10.pdf)
-- [Malvarlığının Dondurulması Kararının Kaldırılması Kararı (Karar Sayısı: 2026/7)](https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-11.pdf)
+**YÜRÜTME VE İDARE BÖLÜMÜ / KURUL KARARLARI**
+- [Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15143 (1-227) Sayılı Kararları](https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-3.pdf)
+- [Enerji Piyasası Düzenleme Kurulunun 24/12/2026 Tarihli ve 15162, 15170, 15174, 15175, 15176, 15177, 15178, 15179, 15180, 15181, 15182, 15186 ve 15187 Sayılı Kararları](https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-4.pdf)
 
 ## Kurum sayfaları
