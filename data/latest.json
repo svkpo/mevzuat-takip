@@ -1,61 +1,69 @@
 {
-  "tarih": "2026-12-28",
-  "olusturulma": "2026-12-28T12:22:54+03:00",
+  "tarih": "2026-12-29",
+  "olusturulma": "2026-12-29T12:07:41+03:00",
   "resmi_gazete": {
     "kaynak": "Resmî Gazete",
     "sayilar": [
       {
-        "tarih": "2026-12-28",
-        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-28",
+        "tarih": "2026-12-29",
+        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-29",
         "status": "ok",
-        "tarih_metni": "28 Aralık 2026",
-        "sayi": "33474",
+        "tarih_metni": "29 Aralık 2026",
+        "sayi": "33475",
         "items": [
           {
             "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
             "tur": "YÖNETMELİKLER",
-            "baslik": "Ankara Hacı Bayram Veli Üniversitesi Yapay Zeka Hukuku Uygulama ve Araştırma Merkezi Yönetmeliği",
-            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-1.htm",
+            "baslik": "İcra ve İflâs Kanunu Uyarınca Elektronik Ortamda Yapılacak Satışların Usulü Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-1.htm",
             "mukerrer": false,
             "anahtar_kelime": []
           },
           {
             "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
             "tur": "YÖNETMELİKLER",
-            "baslik": "Ankara Yıldırım Beyazıt Üniversitesi Kariyer Planlaması ve Yönetimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-2.htm",
+            "baslik": "Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-2.htm",
             "mukerrer": false,
             "anahtar_kelime": []
           },
           {
             "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
             "tur": "YÖNETMELİKLER",
-            "baslik": "İstanbul Arel Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
-            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-3.htm",
+            "baslik": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm",
             "mukerrer": false,
             "anahtar_kelime": []
           },
           {
             "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
-            "tur": "YÖNETMELİKLER",
-            "baslik": "İstanbul Arel Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
-            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-4.htm",
+            "tur": "TEBLİĞLER",
+            "baslik": "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm",
             "mukerrer": false,
             "anahtar_kelime": []
           },
           {
             "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
-            "tur": "YÖNETMELİKLER",
-            "baslik": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim Öğretim Yönetmeliği",
-            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-5.htm",
+            "tur": "TEBLİĞLER",
+            "baslik": "Milli Emlak Genel Tebliği (Sıra No: 429)",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-5.htm",
             "mukerrer": false,
             "anahtar_kelime": []
           },
           {
             "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
-            "tur": "GENELGE",
-            "baslik": "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031) ile İlgili 2026/17 Sayılı Cumhurbaşkanlığı Genelgesi",
-            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-6.pdf",
+            "tur": "TEBLİĞLER",
+            "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2026/11)",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-6.htm",
+            "mukerrer": false,
+            "anahtar_kelime": []
+          },
+          {
+            "bolum": "YARGI BÖLÜMÜ",
+            "tur": "DANIŞTAY KARARI",
+            "baslik": "Danıştay Dördüncü Dairesine Ait Karar",
+            "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-7.pdf",
             "mukerrer": false,
             "anahtar_kelime": []
           }
