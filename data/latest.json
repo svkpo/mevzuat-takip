@@ -1,13 +1,22 @@
 {
-  "tarih": "2027-01-01",
-  "olusturulma": "2027-01-01T12:19:56+03:00",
+  "tarih": "2027-01-02",
+  "olusturulma": "2027-01-02T11:49:07+03:00",
   "resmi_gazete": {
     "kaynak": "Resmî Gazete",
     "sayilar": [
       {
         "tarih": "2027-01-01",
         "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2027-01-01",
-        "status": "bos_veya_ayristirilamadi",
+        "status": "erisilemedi",
+        "hata": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=30)",
+        "items": [],
+        "notes": []
+      },
+      {
+        "tarih": "2027-01-02",
+        "url": "https://www.resmigazete.gov.tr/fihrist?tarih=2027-01-02",
+        "status": "erisilemedi",
+        "hata": "ReadTimeout: HTTPSConnectionPool(host='www.resmigazete.gov.tr', port=443): Read timed out. (read timeout=30)",
         "items": [],
         "notes": []
       }
